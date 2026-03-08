@@ -40,3 +40,13 @@ MLmodel/images/
 # OS
 .DS_Store
 Thumbs.db
+
+# Clinical notes dataset (large/raw data)
+clinical_notes_model/dataset/
+
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoints/
+models/
