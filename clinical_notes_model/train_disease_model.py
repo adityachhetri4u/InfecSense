@@ -15,7 +15,7 @@ print("Using device:", device)
 # ---------------------------
 # Load dataset
 # ---------------------------
-df = pd.read_csv("dataset/final_labeled_dataset.csv")
+df = pd.read_csv("dataset/final_labeled_dataset_filtered.csv")
 
 df = df.dropna(subset=["text", "label_id"])
 
@@ -68,14 +68,14 @@ val_dataset = ClinicalDataset(val_texts, val_labels)
 
 train_loader = DataLoader(
     train_dataset,
-    batch_size=16,
+    batch_size=8,
     shuffle=True,
     num_workers=0
 )
 
 val_loader = DataLoader(
     val_dataset,
-    batch_size=16,
+    batch_size=8,
     num_workers=0
 )
 
