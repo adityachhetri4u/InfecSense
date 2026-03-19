@@ -3,7 +3,7 @@ from sklearn.preprocessing import LabelEncoder
 
 print("Loading dataset...")
 
-df = pd.read_csv("dataset/final_labeled_dataset.csv")
+df = pd.read_csv("dataset/normalized_smart.csv")
 
 # -------------------------
 # Step 1: Remove rare diseases
