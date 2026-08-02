@@ -1,0 +1,2 @@
+Model,Description,Risk_Threshold,Positive_Rate,N_High_Risk,N_Moderate_Risk,N_Low_Risk
+Rule-Based Engine,Deterministic percentile-based thresholds,0.6,0.11041943055413818,1082,2699,6018

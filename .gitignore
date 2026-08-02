@@ -2,6 +2,10 @@
 venv/
 .venv/
 MLmodel/venv/
+myenv/
+
+# Data and models
+smartwatch_model/catboost_info/
 
 # Python cache / compiled files
 __pycache__/
